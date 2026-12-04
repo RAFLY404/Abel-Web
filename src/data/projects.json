@@ -9,28 +9,14 @@
     "role": "Web developer",
     "technologies": [
       "React",
-      "Vite"
+      "Vite",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Three.js"
     ],
     "liveUrl": "",
     "sourceUrl": "",
     "previewStyle": "browser",
     "theme": "lime"
-  },
-  {
-    "id": "project-two",
-    "title": "Another project title",
-    "category": "COURSEWORK · TEAM PROJECT",
-    "description": "Explain your contribution and what you learned.",
-    "image": "",
-    "imageAlt": "Screenshot of your project",
-    "role": "Your role",
-    "technologies": [
-      "Technology 1",
-      "Technology 2"
-    ],
-    "liveUrl": "",
-    "sourceUrl": "",
-    "previewStyle": "note",
-    "theme": "lavender"
   }
 ]
