@@ -1,0 +1,36 @@
+[
+  {
+    "id": "acen-arch",
+    "title": "ACEN Arch",
+    "category": "DIGITAL ARCHITECTURE PORTFOLIO · PERSONAL PROJECT",
+    "description": "Acen Arch is a digital portfolio site for ACEN Architecture, presenting architectural projects, studio identity, news, and contact info through an interactive web experience. Built with React + Vite, it includes Home, Projects, About Us, What's On, and Contact pages, plus a 3D moodboard, animated transitions, and image-driven layouts that make the site feel like a true digital architectural studio.",
+    "image": "/projects/acen-arch.png",
+    "imageAlt": "ACEN Arch project gallery showing architectural projects in a dark grid layout.",
+    "role": "Web developer",
+    "technologies": [
+      "React",
+      "Vite"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "",
+    "previewStyle": "browser",
+    "theme": "lime"
+  },
+  {
+    "id": "project-two",
+    "title": "Another project title",
+    "category": "COURSEWORK · TEAM PROJECT",
+    "description": "Explain your contribution and what you learned.",
+    "image": "",
+    "imageAlt": "Screenshot of your project",
+    "role": "Your role",
+    "technologies": [
+      "Technology 1",
+      "Technology 2"
+    ],
+    "liveUrl": "",
+    "sourceUrl": "",
+    "previewStyle": "note",
+    "theme": "lavender"
+  }
+]
