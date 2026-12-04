@@ -70,7 +70,7 @@ export const contact = {
   emailLabel: "abelleonard26@gmail.com",
   emailHref: "mailto:abelleonard26@gmail.com",
   socialLinks: [
-    { label: "LINKEDIN", href: "#contact" },
-    { label: "GITHUB", href: "#contact" },
+    { label: "LINKEDIN", href: "www.linkedin.com/in/abel-leonard-4a91a3326" },
+    { label: "GITHUB", href: "https://github.com/abelleonard26-glitch" },
   ],
 };
