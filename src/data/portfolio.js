@@ -67,8 +67,8 @@ export const focusGroups = [
 ];
 
 export const contact = {
-  emailLabel: "ADD YOUR EMAIL ADDRESS",
-  emailHref: "#contact",
+  emailLabel: "abelleonard26@gmail.com",
+  emailHref: "mailto:abelleonard26@gmail.com",
   socialLinks: [
     { label: "LINKEDIN", href: "#contact" },
     { label: "GITHUB", href: "#contact" },
