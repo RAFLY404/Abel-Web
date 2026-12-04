@@ -85,7 +85,7 @@ export default function Projects() {
             <br />
             <span className="serif-word">projects.</span>
           </h2>
-          <p>A selection of academic and personal work. Project details can be added as they are ready.</p>
+          <p>A selection of academic and personal work. </p>
         </div>
         <div className="project-grid">
           {projects.map((project, index) => (
