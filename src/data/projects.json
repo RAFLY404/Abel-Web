@@ -78,7 +78,7 @@
     "title": "Hand Gesture Recognition",
     "category": "MACHINE LEARNING · ACADEMIC PROJECT",
     "description": "A machine learning-based application that detects and classifies hand gestures in real time using computer vision and Random Forest. Built with Python and Streamlit, the system recognizes five different hand gestures through a live webcam feed.",
-    "image": "/projects/hand-gesture-recognition.jpeg",
+    "image": "/projects/hand-gesture.jpeg",
     "imageAlt": "Hand Gesture Recognition project gallery showing real-time hand gesture detection and classification.",
     "role": "Machine Learning Engineer",
     "technologies": ["Python", "Scikit-learn", "Pandas"],
