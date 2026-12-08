@@ -60,6 +60,29 @@
     "sourceUrl": "https://github.com/abelleonard26-glitch/Fraud-Detection",
     "previewStyle": "browser",
     "theme": "lime"
+  },
+  {
+    "id": "Tsunami-Prediction",
+    "title": "Tsunami Prediction Using Machine Learning & Deep Learning",
+    "category": "MACHINE LEARNING / DATA SCIENCE PORTFOLIO · ACADEMIC PROJECT",
+    "description": "Conducted a comparative study of Machine Learning and Deep Learning models for tsunami prediction using the NOAA Global Historical Tsunami Database. Evaluated four algorithms: Logistic Regression, Decision Tree, Random Forest, and Deep Neural Network (DNN), based on Accuracy, Precision, Recall, F1-Score, and ROC-AUC. Applied SHAP (SHapley Additive exPlanations) to analyze feature importance and identify key factors influencing tsunami prediction. Random Forest achieved the best overall performance among the evaluated models.",
+    "image": "/projects/tsunami-prediction.jpeg",
+    "imageAlt": "Tsunami Prediction project gallery showing machine learning and deep learning approaches for predicting tsunamis.",
+    "role": "Data Scientist",
+    "technologies": ["Python", "TensorFlow", "Pandas"],
+    "liveUrl": "",
+    "sourceUrl": "https://binusianorg-my.sharepoint.com/personal/khen_daely_binus_ac_id/_layouts/15/guestaccess.aspx?share=IgB6S0x2Wa6STaKOdsyoxqXuAakbdnUZ3PR4P3QziWJDudo&e=Xv1pTe"
+  },
+  {
+    "id": "hand-gesture-recognition",
+    "title": "Hand Gesture Recognition",
+    "category": "MACHINE LEARNING · ACADEMIC PROJECT",
+    "description": "A machine learning-based application that detects and classifies hand gestures in real time using computer vision and Random Forest. Built with Python and Streamlit, the system recognizes five different hand gestures through a live webcam feed.",
+    "image": "/projects/hand-gesture-recognition.jpeg",
+    "imageAlt": "Hand Gesture Recognition project gallery showing real-time hand gesture detection and classification.",
+    "role": "Machine Learning Engineer",
+    "technologies": ["Python", "Scikit-learn", "Pandas"],
+    "liveUrl": "",
+    "sourceUrl": "https://github.com/abelleonard26-glitch/Hand-Gesture-Recognition"
   }
-  
 ]
